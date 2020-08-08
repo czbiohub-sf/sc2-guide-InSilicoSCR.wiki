@@ -16,6 +16,19 @@ We built KrakenUniq databases for two collections of genomes:
 
 (2) NCBI [RefSeq Complete Bacterial Genomes](https://www.ncbi.nlm.nih.gov/refseq/about/prokaryotes/), includes 17404 bacterial genomes (downloaded on 2020/06/07).
 
+(3) Collections of high priority pathogen organisms `pathogen_taxids`
+
+  ```
+  DBNAME="pathogen_strains_20200807"
+  krakenuniq-download --db $DBNAME taxonomy
+  
+  cat pathogen_taxids  | xargs -IXX bash -c "krakenuniq-download --db pathogen_strains --threads 32 --dust genbank/bacteria/Any/species_taxid=XX"
+  krakenuniq-download --db pathogen_strains_20200807 --threads 32 --dust genbank/fungi/Any/species_taxid=42068
+  krakenuniq-download --db pathogen_strains_20200807 --threads 32 --dust genbank/fungi/Any/species_taxid=5476
+
+  krakenuniq-build --db pathogen_strains_20200807 --kmer-len 20 --threads 32 --taxids-for-genomes --taxids-for-sequences
+  ```
+
 # Screening DNA/RNA sequencing data
 
 ## HMP
