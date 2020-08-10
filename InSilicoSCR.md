@@ -16,7 +16,7 @@ We built KrakenUniq databases for two collections of genomes:
 
 (2) NCBI [RefSeq Complete Bacterial Genomes](https://www.ncbi.nlm.nih.gov/refseq/about/prokaryotes/), includes 17404 bacterial genomes (downloaded on 2020/06/07).
 
-(3) Collections of high priority pathogen organisms `pathogen_taxids`
+(3) Collections of high priority pathogen organisms `pathogen_taxids`: include 42522 genomes (4307296 sequences). 
 
   ```
   DBNAME="pathogen_strains_20200807"
