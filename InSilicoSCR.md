@@ -26,7 +26,7 @@ We built KrakenUniq databases for two collections of genomes:
   krakenuniq-download --db pathogen_strains_20200807 --threads 32 --dust genbank/fungi/Any/species_taxid=42068
   krakenuniq-download --db pathogen_strains_20200807 --threads 32 --dust genbank/fungi/Any/species_taxid=5476
 
-  krakenuniq-build --db pathogen_strains_20200807 --kmer-len 20 --threads 32 --taxids-for-genomes --taxids-for-sequences
+  krakenuniq-build --db pathogen_strains_20200807 --kmer-len 20 --threads 32 --jellyfish-hash-size 6400M --taxids-for-genomes --taxids-for-sequences
   ```
 
 # Screening DNA/RNA sequencing data
