@@ -21,11 +21,11 @@ We built KrakenUniq databases for two collections of genomes:
 
 - Two mislabeled taxonomy groups are removed before building the k-mer database: `Callithrix_jacchus-tax9483` and `Trichoderma_harzianum-tax5544`.
 
-- The pre-built database `viral-neighbors-20200605-wo` is available at s3://microbiome-chunyu/dbs/viral-neighbors-20200605-wo.
+- The pre-built database `viral-neighbors-20200605-wo` is available at s3://czhao-bucket/2020-sc2-inSilicoSCR/dbs/viral-neighbors-20200605-wo.
 
 (2) NCBI [RefSeq Complete Bacterial Genomes](https://www.ncbi.nlm.nih.gov/refseq/about/prokaryotes/), includes 17404 bacterial genomes (downloaded on 2020/06/07). 
 
-- The pre-built database `refseq-bacteria-20200607` is available at s3://microbiome-chunyu/dbs/refseq-bacteria-20200607.
+- The pre-built database `refseq-bacteria-20200607` is available at s3://czhao-bucket/2020-sc2-inSilicoSCR/dbs/refseq-bacteria-20200607.
 
 (3) Collections of **high priority pathogen organisms** `pathogen_taxids`: include 42522 genomes (4307296 sequences). 
 
@@ -40,7 +40,7 @@ We built KrakenUniq databases for two collections of genomes:
   krakenuniq-build --db pathogen_strains_20200807 --kmer-len 20 --threads 32 --jellyfish-hash-size 6400M --taxids-for-genomes --taxids-for-sequences
   ```
 
-- The pre-built database `pathogen_strains_20200807` is available at s3://microbiome-chunyu/dbs/pathogen_strains_20200807. 
+- The pre-built database `pathogen_strains_20200807` is available at s3://czhao-bucket/2020-sc2-inSilicoSCR/dbs/pathogen_strains_20200807. 
 
 
 # Screening DNA/RNA sequencing data
